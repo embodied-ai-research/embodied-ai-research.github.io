@@ -15,22 +15,24 @@ export const publications = [
       "Z. Deng",
       "J. Qin"
     ],
-    "venue": "Preprint",
-    "venueShort": "Preprint",
+    "venue": "arXiv preprint arXiv:2611.27305",
+    "venueShort": "arXiv",
     "year": 2026,
     "links": {
+      "arxiv": "https://arxiv.org/abs/2611.27305",
+      "pdf": "https://arxiv.org/pdf/2611.27305",
       "project": "https://embodied-ai-research.github.io/ManipScope_webpage/",
       "code": "https://github.com/USTC-AIR-Lab/ManiScope",
       "evaluate": "https://embodied-ai-research.github.io/ManipScope_webpage/participate/",
       "leaderboard": "https://embodied-ai-research.github.io/ManipScope_webpage/leaderboard/"
     },
-    "pendingLinks": [
-      "arxiv"
-    ],
     "bibtex": {
       "type": "misc",
       "author": "Li, Jiacheng and Li, Yaping and Xu, Congsheng and Liu, Qingchen and Wang, Haonan and Deng, Zhijie and Qin, Jiahu",
-      "note": "Preprint; arXiv identifier to be added"
+      "eprint": "2611.27305",
+      "archivePrefix": "arXiv",
+      "primaryClass": "cs.RO",
+      "url": "https://arxiv.org/abs/2611.27305"
     },
     "teaser": {
       "en": {

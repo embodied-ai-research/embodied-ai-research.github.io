@@ -1,4 +1,4 @@
-import { ME, publications } from "./publications.js?v=20261120-manipscope";
+import { ME, publications } from "./publications.js?v=20261126-manipscope-arxiv";
 
 const LINK_LABELS = {
   arxiv: ["arXiv", "arXiv"],
